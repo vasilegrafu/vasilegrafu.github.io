@@ -215,6 +215,10 @@
   break-after: avoid;
   page-break-after: avoid;
 }
+/* It heads the blocks under it, so it is set larger than the Tech label. */
+.resume-print .projects-label .label {
+  font-size: 9.5pt;
+}
 /* One key project: a context line, then what I did, indented under it. The
    context line never ends a page on its own. */
 .resume-print .project {
