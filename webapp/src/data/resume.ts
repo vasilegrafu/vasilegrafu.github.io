@@ -43,7 +43,7 @@ export const resume = {
   // A function rather than a string: the year counts come from the build year,
   // which only exists once Vite has substituted it (see yearsSince).
   summary: () => [
-    `Engineering manager and hands-on architect with ${yearsSince(careerStart)}+ years in software, from game programming at Ubisoft to agentic AI platforms at nShift. I lead nShift's Webservices Team, whose services handle millions of requests a day for 10,000+ business clients. I am responsible for the multi-agent AI assistant built into nShift's products and for the company's gateway that connects AI agents to its systems. ${yearsSince(leadershipStart)} years leading teams, five of them running two at once, and still writing a large share of the code.`,
+    `Engineering manager and hands-on software architect with ${yearsSince(careerStart)}+ years in software. I started in game programming at Ubisoft, and today I build agentic AI platforms at nShift. I lead nShift's Webservices Team. Its services handle millions of requests a day for more than 10,000 business clients. I am also responsible for the multi-agent AI assistant inside nShift's products, and for the gateway that connects AI agents to the company's systems. I have led teams for ${yearsSince(leadershipStart)} years, for five of them two teams at the same time, and I still write a large part of the code.`,
   ],
   languages: 'Romanian (native), English (professional working proficiency)',
 
@@ -62,7 +62,7 @@ export const resume = {
     },
     {
       label: 'Delivery and quality',
-      text: 'from proof of concept to production, roadmaps, cross-team adoption; end-to-end and regression test automation (pytest, Playwright)',
+      text: 'from proof of concept to production, roadmaps, adoption across teams; end-to-end and regression test automation (pytest, Playwright)',
     },
     {
       label: 'Data and frontend',
@@ -79,9 +79,9 @@ export const resume = {
      *  last line leads straight into the two projects under it. */
     intro: {
       paragraphs: [
-        'What occupies me most these days is how AI changes the way software gets built.',
-        'AI makes code fast and cheap to write; it does not keep a system coherent, understood and under control. That is the part I care about: bringing AI into real engineering without losing what makes software trustworthy.',
-        'Two projects in that direction:',
+        'My main interest today is how AI changes the way we build software.',
+        'AI makes code fast and cheap to write. But it does not keep a system consistent, understood and under control. This is the part I work on: using AI in real engineering without losing the qualities that make software reliable.',
+        'Two projects on this topic:',
       ],
     },
     /** The projects, in the order of the list above. Each one's `meta` is
@@ -108,10 +108,10 @@ export const resume = {
         where: 'personal project',
         bullets: [
           {
-            text: 'A Claude Code skill that writes a product specification with you, in plain words, and keeps it as a graph of small, linked facts, so nothing is written twice and every change shows what it touches before it is made.',
+            text: 'A Claude Code skill that helps you write a product specification in plain language. It stores the specification as a graph of small, linked facts. Each fact is written only once, and before you make a change, it shows you what the change will affect.',
           },
           {
-            text: 'Reverse-engineers existing products with specialised agents; people read the result in a browser, coding agents query the same files. Published with a research article and a five-episode video tutorial series.',
+            text: 'Specialised AI agents can also create the specification from an existing product. People read the result in a browser, and coding agents read the same files. Published with a research article and a series of five video tutorials.',
           },
         ] as ResumeBullet[],
         tech: 'Claude Code, Agent Skills, multi-agent, Python, SQLite, JavaScript',
@@ -129,10 +129,10 @@ export const resume = {
         where: 'personal project (in progress)',
         bullets: [
           {
-            text: 'A Claude Code skill that builds from existing codebases instead of from imagination: it measures what a codebase\'s parts agree on, writes new code to that contract, and asks wherever they disagree, so the AI decides only what you want it to decide.',
+            text: 'A Claude Code skill that makes AI follow the existing code instead of inventing its own design. It finds the patterns that the parts of a codebase share, writes new code that follows them, and asks the developer when the parts do not agree. The AI decides only what you allow it to decide.',
           },
           {
-            text: 'Adds features in the house style, or migrates and translates an application to another stack and checks the result in steps: it builds, its tests pass, and its structure and API match the original. Measured on codebases of up to 12,000 files; reads Python, TypeScript, JavaScript and C#.',
+            text: 'It adds features in the style of the existing code, or moves an application to another technology stack. It checks the result step by step: the code builds, the tests pass, and the structure and API match the original. Tested on codebases of up to 12,000 files, in Python, TypeScript, JavaScript and C#.',
           },
         ] as ResumeBullet[],
         tech: 'Claude Code, Agent Skills, Python',
@@ -146,96 +146,104 @@ export const resume = {
       location: 'Bucharest, Romania',
       position: 'Engineering Manager',
       company: 'nShift (formerly Consignor)',
-      about: 'Global delivery-management platform: over 1,000 carriers across some 190 countries.',
+      about: 'A global delivery management platform, connected to more than 1,000 carriers in about 190 countries.',
       bullets: [
         {
           lead: 'Team leadership:',
-          text: "lead the Webservices Team, one of nShift's core teams. I set direction and engineering standards, including end-to-end test automation and CI/CD to AWS, own the architecture, and hire and mentor.",
+          text: "lead the Webservices Team, one of nShift's core teams. I set the team's direction and engineering standards, including end-to-end test automation and CI/CD to AWS. I own the architecture, and I hire and mentor developers.",
         },
       ],
       projects: [
         {
           name: 'nShift Companion, AI assistant',
           context:
-            "a central piece of nShift's strategy for opening its products to customers through conversation. Built into the checkout, tracking, returns, audit and portal products, with an agent of its own for each product.",
+            "an AI assistant that lets customers use nShift's products through conversation, a key part of nShift's strategy. It is built into the checkout, tracking, returns, audit and portal products, and each product has its own AI agent.",
           bullets: [
             {
               lead: 'Hybrid routing:',
-              text: "designed the routing model. Every product has its own agent, and the widget embedded in a product sends each request straight to it, with the user's original message and the full conversation history and no orchestrator in between. An agent that lacks the expertise for a question delegates it to another product's agent.",
+              text: "designed how requests reach the right agent. The chat window inside each product sends every request directly to that product's agent, with the user's original message and the full conversation history. There is no central orchestrator. When an agent cannot answer a question, it passes the question to another product's agent.",
             },
             {
               lead: 'Agent-to-agent delegation:',
-              text: "built the peer-to-peer delegation behind it: any agent can consult another product's agent through a shared tool. The list of available agents is built from the database at runtime, and a guard prevents agents from delegating in circles.",
+              text: "built this delegation. Any agent can ask another product's agent for help through a shared tool. The list of available agents is loaded from the database at runtime, and a check stops agents from passing a question around in a loop.",
             },
             {
-              lead: 'Five production agents,',
-              text: "built and shipped (tracking, returns, portal, audit and QA testing), each with product-specific prompts kept under version control, its own tool set and knowledge-base scope, and admin-managed starter questions (backend endpoints plus admin UI).",
+              lead: 'Five production agents:',
+              text: 'built and released the agents for tracking, returns, the portal, audit and QA testing. Each agent has its own prompts (kept under version control), its own tools and its own part of the knowledge base. Admins manage the starter questions each agent suggests.',
             },
             {
               lead: 'Knowledge (RAG):',
-              text: "built the pipeline that imports the help-centre articles and keeps them in sync on a schedule, limits each agent to its own product's content, and cites the source articles in its answers.",
+              text: "built the pipeline that imports the help-centre articles and keeps them up to date on a schedule. Each agent searches only its own product's articles and names its sources in its answers.",
             },
             {
-              lead: 'Actions, not just answers:',
-              text: 'connected the agents to company systems through MCP, including invoicing and user management.',
+              lead: 'Actions:',
+              text: 'connected the agents to company systems through MCP, including invoicing and user management, so they can take actions and not only answer questions.',
             },
           ],
         },
         {
           name: 'Enterprise MCP Gateway',
           context:
-            "nShift's single, governed entry point between AI agents (its own assistant and third-party agent platforms) and its systems, built on the open-source agentgateway. It fronts tool servers across several product areas, among them shipment tracking, checkout, user management, invoicing and pickup locations, in two variants: one for internal staff and one for external customers.",
+            "the single, controlled entry point between AI agents and nShift's systems, built on the open-source agentgateway. It serves nShift's own assistant and third-party agent platforms. It connects them to tool servers for several product areas, including shipment tracking, checkout, user management, invoicing and pickup locations. There are two versions: one for internal staff and one for external customers.",
           bullets: [
             {
+              lead: 'Ownership:',
+              text: 'created the gateway and took it from the first commit to production in all environments in 2026, writing most of the code.',
+            },
+            {
               lead: 'Access control:',
-              text: 'designed it so that every agent is identified and reaches only the systems and tools it is allowed to use; each variant publishes only the tools its audience may use.',
+              text: 'designed the security model. Every agent must identify itself and can reach only the systems and tools it is allowed to use. Each version publishes only the tools that its users are allowed to use.',
             },
             {
               lead: 'Existing APIs as AI tools:',
-              text: 'published existing REST APIs as MCP tools without rewriting them, with one endpoint per product that combines several tool servers into a single catalogue.',
+              text: 'published existing REST APIs as MCP tools without rewriting them. Each product has one endpoint that combines several tool servers into one list of tools.',
+            },
+            {
+              lead: 'Adoption:',
+              text: 'wrote the architecture documentation and an onboarding guide, so that other teams can add their own MCP servers.',
             },
           ],
         },
         {
           name: 'Custom Price Calculation',
           context:
-            "the new pricing engine behind nShift's self-service carrier rate cards. Customers keep their negotiated prices (zones, weight bands, surcharges, discounts) and get the exact cost of every shipment. It replaces the pricing engine I wrote in 2009.",
+            "the new pricing engine behind nShift's self-service carrier rate cards. Customers store the prices they negotiated with their carriers (zones, weight bands, surcharges, discounts) and get the exact cost of every shipment. It replaces the pricing engine I wrote in 2009.",
           bullets: [
             {
               lead: 'Engine and API:',
-              text: 'main developer on a three-person team; designed the API as its own service and built most of its endpoints and the editor logic.',
+              text: 'main developer in a team of three. I designed the API as a separate service and built most of its endpoints and the logic behind the editor. I also own the roadmap for new engine features.',
             },
             {
-              lead: 'Built for real agreements:',
-              text: 'added several price sheets per service, 16 ready-made templates, drafts, versions and publishing, and one checked intake whose errors name the exact line, so a rate card cannot go live half-valid.',
+              lead: 'Rate card features:',
+              text: 'added several price sheets per carrier service, 16 ready-made templates, drafts, versions and publishing. Every change goes through one validation step, and each error shows the exact line, so a rate card with errors cannot go live.',
             },
             {
               lead: 'Migration:',
-              text: 'own the move of existing customers from the legacy service, with regression tests that keep their prices identical.',
+              text: 'own the move of existing customers from the old service, with regression tests that keep their prices exactly the same.',
             },
             {
               lead: 'AI:',
-              text: 'built a proof of concept in which an agent edits a rate card from a plain-language instruction or builds one from an attached price list; now connecting the editor to nShift Companion.',
+              text: 'built a proof of concept in which an AI agent changes a rate card from an instruction in plain language, or creates one from an attached price list. I am now connecting the editor to nShift Companion.',
             },
           ],
         },
         {
           name: 'Address Lookup',
           context:
-            "nShift's central address intelligence service, providing autocomplete, validation, geocoding and distance calculation across many countries; it powers pickup-point search at checkout.",
+            "nShift's central address service for many countries. It provides address autocomplete, validation, geocoding and distance calculation, and it powers the search for pickup points at checkout.",
           bullets: [
             {
-              text: 'Created the service from a proof of concept and led it as technical owner for three years, writing about 90% of the code. Drove its performance under load, its adoption across nShift products, and a cost-efficient data strategy: a licensed address dataset answers first, and a paid map API is used only as a fallback.',
+              text: 'Created the service from a proof of concept and was its technical owner for three years, writing about 90% of the code. Led its performance work, its adoption by other nShift products, and a design that keeps costs low: a licensed address dataset answers first, and a paid map API is used only when the dataset has no answer.',
             },
           ],
         },
         {
           name: 'FileWatcher',
           context:
-            'a cross-platform agent (Windows, Linux, macOS) that runs unattended on customer systems and reliably delivers files from local folders and FTP/SFTP servers to nShift, with full traceability and safe self-updates.',
+            'a background program for Windows, Linux and macOS that runs on customer machines without supervision. It collects files from local folders and FTP/SFTP servers and delivers them reliably to nShift. Every file can be tracked, and the program updates itself safely.',
           bullets: [
             {
-              text: 'Technical lead, directing the development team, including an external contractor, from requirements to release.',
+              text: 'Technical lead: I direct the development team, including an external contractor, from requirements to release.',
             },
           ],
         },
@@ -247,15 +255,15 @@ export const resume = {
       location: 'Bucharest, Romania',
       position: 'Team Manager',
       company: 'Consignor (formerly Edisoft)',
-      about: "Scandinavia's leading multi-carrier shipping software; merged into nShift in 2021.",
+      about: 'The leading multi-carrier shipping software in Scandinavia. It merged into nShift in 2021.',
       bullets: [
         {
           lead: 'Two teams at once:',
-          text: 'led the Webservices Team, running the web services behind the Consignor client components, and the Integration Team, which brought Consignor into WooCommerce, Magento and Klarna.',
+          text: 'led the Webservices Team, which ran the web services behind the Consignor client applications, and the Integration Team, which connected Consignor to WooCommerce, Magento and Klarna.',
         },
         {
           lead: 'Architecture:',
-          text: 'owned the design decisions across the Consignor suite: service boundaries, shared components and the data model.',
+          text: 'owned the design decisions for the whole Consignor product suite: service boundaries, shared components and the data model.',
         },
         {
           lead: 'Cloud:',
@@ -272,11 +280,19 @@ export const resume = {
       bullets: [
         {
           lead: 'Webservices Team:',
-          text: 'led the team behind the 50 web services that served the Consignor suite; mentored and helped hire the developers who joined.',
+          text: 'led the team behind the 50 web services that the Consignor product suite used to serve more than 10,000 business clients. I helped hire new developers and mentored them.',
         },
         {
           lead: 'Core applications:',
-          text: 'built Routing Codes and Sending Edifacts, both still part of the nShift platform today.',
+          text: 'built Routing Codes and Sending Edifacts. Both are still part of the nShift platform today.',
+        },
+        {
+          lead: 'Custom Price Calculation Engine:',
+          text: 'continued to develop the engine I built in 2009, as more of the platform started to use it.',
+        },
+        {
+          lead: 'Hands-on:',
+          text: 'wrote a large part of the code myself, working inside the team, not only managing it.',
         },
       ],
       tech: 'C#, .NET, ASP.NET MVC, WCF, SQL Server, JavaScript, AWS (EC2, S3)',
@@ -289,25 +305,64 @@ export const resume = {
       bullets: [
         {
           lead: 'Custom Price Calculation Engine:',
-          text: 'designed and built it. Customers upload the rates agreed with their carriers, and the engine prices every shipment from them. Written in 2009, still in production across nShift, and large enough that it grew its own team. I am now the main developer of its replacement (Custom Price Calculation, above).',
+          text: 'designed and built it in 2009. Customers upload the prices they agreed with their carriers, and the engine calculates the price of every shipment from them. It is still in production across nShift and is now large enough to have its own team. Today I am the main developer of its replacement (Custom Price Calculation, above).',
+        },
+        {
+          lead: 'Promotion:',
+          text: 'when the team manager left in 2010, I took over the Webservices Team as Technical Lead.',
         },
       ],
       tech: 'C#, .NET, ASP.NET Web Forms, WCF, SQL Server',
     },
-  ] as ResumeRole[],
-
-  earlier: [
     {
-      title: 'Senior Software Engineer | TeamNet',
       period: '2008 - 2009',
-      text: 'owned Optimus ERP modules end to end, from specification to deployment. C#, .NET, SQL Server.',
+      location: 'Bucharest, Romania',
+      position: 'Senior Software Engineer',
+      company: 'TeamNet',
+      about: 'A Romanian technology and systems integration company, working for large public and private organisations.',
+      bullets: [
+        {
+          lead: 'Optimus ERP modules:',
+          text: 'owned modules of the Optimus ERP system from start to finish: specification, development, testing and deployment.',
+        },
+        {
+          lead: 'Feature planning:',
+          text: 'planned the development of new features together with the design department.',
+        },
+        {
+          lead: 'Quality:',
+          text: 'improved existing features, and analysed and fixed every defect reported by the quality department.',
+        },
+      ],
+      tech: 'C#, .NET, WinForms, SQL Server',
     },
     {
-      title: 'Game Programmer | Ubisoft',
       period: '2005 - 2008',
-      text: "gameplay and platform modules for Silent Hunter 4, King Kong, Blazing Angels and Tom Clancy's H.A.W.X. C++.",
+      location: 'Bucharest, Romania',
+      position: 'Game Programmer',
+      company: 'Ubisoft',
+      about: 'One of the largest video game publishers in the world. Its Bucharest studio was its first production studio outside France.',
+      bullets: [
+        {
+          lead: 'Silent Hunter 4:',
+          text: 'designed and built the framework that manages how the crew, weapons and equipment of the submarine develop during the game.',
+        },
+        {
+          lead: 'King Kong (PC):',
+          text: 'Windows Media Center integration, multithreaded rendering and the security module.',
+        },
+        {
+          lead: 'Blazing Angels (PC):',
+          text: 'the save and load system, and the Windows Media Center integration.',
+        },
+        {
+          lead: "Tom Clancy's H.A.W.X:",
+          text: 'the ERS (Enhanced Reality System) module.',
+        },
+      ],
+      tech: 'C++, STL',
     },
-  ],
+  ] as ResumeRole[],
 
   education: [
     {

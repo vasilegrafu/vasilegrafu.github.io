@@ -191,17 +191,6 @@ export default function ResumePrintPage() {
         </div>
       ))}
 
-      <div className="role earlier">
-        <div className="role-head">
-          <h3>Earlier career</h3>
-        </div>
-        {resume.earlier.map((e) => (
-          <p key={e.title}>
-            <b>{e.title}</b> <span className="meta">({e.period})</span>: {e.text}
-          </p>
-        ))}
-      </div>
-
       <h2>Education</h2>
       {resume.education.map((e) => (
         <p key={e.degree}>

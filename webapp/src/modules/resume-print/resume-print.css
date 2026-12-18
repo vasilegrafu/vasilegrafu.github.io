@@ -236,15 +236,10 @@
   margin-left: 22px;
 }
 
-/* Short blocks that should not split across a page: the open-source entry
-   and the two earlier roles. */
-.resume-print .keep,
-.resume-print .earlier {
+/* Short blocks that should not split across a page: the open-source entry. */
+.resume-print .keep {
   break-inside: avoid;
   page-break-inside: avoid;
-}
-.resume-print .earlier p {
-  margin-top: 6px;
 }
 .resume-print .nowrap {
   white-space: nowrap;
