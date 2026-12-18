@@ -36,20 +36,15 @@ export interface ResumeRole {
   tech: string;
 }
 
-/** The year logistics software started: Edisoft, which became Consignor and nShift. */
-const logisticsStart = 2009;
-
 export const resume = {
   /** The site's own title, so the resume and the Career page cannot drift apart. */
   headline: site.title,
 
-  // Functions rather than strings: the year counts come from the build year,
+  // A function rather than a string: the year counts come from the build year,
   // which only exists once Vite has substituted it (see yearsSince).
   summary: () => [
-    `Engineering manager and hands-on architect with ${yearsSince(careerStart)}+ years in software, from game programming at Ubisoft to agentic AI platforms at nShift. I lead nShift's Webservices Team of 8, whose services handle millions of requests a day for 10,000+ business clients. I am responsible for the multi-agent AI assistant built into nShift's products and for the company's gateway that connects AI agents to its systems. ${yearsSince(leadershipStart)} years leading teams, five of them running two at once, and still writing a large share of the code.`,
+    `Engineering manager and hands-on architect with ${yearsSince(careerStart)}+ years in software, from game programming at Ubisoft to agentic AI platforms at nShift. I lead nShift's Webservices Team, whose services handle millions of requests a day for 10,000+ business clients. I am responsible for the multi-agent AI assistant built into nShift's products and for the company's gateway that connects AI agents to its systems. ${yearsSince(leadershipStart)} years leading teams, five of them running two at once, and still writing a large share of the code.`,
   ],
-  industry: () =>
-    `logistics and delivery software (${yearsSince(logisticsStart)} years), video games (3 years)`,
   languages: 'Romanian (native), English (professional working proficiency)',
 
   skills: [
@@ -155,7 +150,7 @@ export const resume = {
       bullets: [
         {
           lead: 'Team leadership:',
-          text: "lead the Webservices Team of 8, one of nShift's core teams. I set direction and engineering standards, including end-to-end test automation and CI/CD to AWS, own the architecture, and hire and mentor.",
+          text: "lead the Webservices Team, one of nShift's core teams. I set direction and engineering standards, including end-to-end test automation and CI/CD to AWS, own the architecture, and hire and mentor.",
         },
       ],
       projects: [
@@ -227,42 +222,20 @@ export const resume = {
         {
           name: 'Address Lookup',
           context:
-            "nShift's shared address service across many countries: autocomplete, validation, geocoding, reverse geocoding, postcode details, address splitting and distance. It powers pickup-point search at checkout.",
+            "nShift's central address intelligence service, providing autocomplete, validation, geocoding and distance calculation across many countries; it powers pickup-point search at checkout.",
           bullets: [
             {
-              lead: 'From proof of concept to platform:',
-              text: 'designed and built it from the first commit; technical owner for three years, writing most of the code and guiding the developers and QA engineers who joined.',
-            },
-            {
-              lead: 'Fast and fair under load:',
-              text: 'built in-memory search indexes for as-you-type speed, stress-tested the service before rollout, and added per-client usage limits and a tracing ID that follows every request across services.',
-            },
-            {
-              lead: 'Quality without the cost:',
-              text: 'designed it so that a licensed address dataset answers first and a paid map service is only a fallback, and built the importer that refreshes the data on a schedule.',
+              text: 'Created the service from a proof of concept and led it as technical owner for three years, writing about 90% of the code. Drove its performance under load, its adoption across nShift products, and a cost-efficient data strategy: a licensed address dataset answers first, and a paid map API is used only as a fallback.',
             },
           ],
         },
         {
           name: 'FileWatcher',
           context:
-            'a background service installed on customer machines (Windows, Linux, macOS) that watches local folders and FTP, FTPS and SFTP servers and delivers every finished file to nShift reliably, even through network drops, restarts and updates.',
+            'a cross-platform agent (Windows, Linux, macOS) that runs unattended on customer systems and reliably delivers files from local folders and FTP/SFTP servers to nShift, with full traceability and safe self-updates.',
           bullets: [
             {
-              lead: 'Lead development:',
-              text: 'own the project and steer the developers on it, including an external contractor, from requirements to release.',
-            },
-            {
-              lead: 'Management web app:',
-              text: 'built most of the local management web UI and API: client accounts, profiles, endpoints, watch targets, settings, audit events and per-file processing status.',
-            },
-            {
-              lead: 'Processing pipeline:',
-              text: 'co-developed the detection of new files, the check that a file has stopped changing before it is sent, the upload, and archiving per watch target. Delivery is at-least-once, and I added the deduplication key that lets the receiving side ignore repeats.',
-            },
-            {
-              lead: 'Testing:',
-              text: 'built an SFTPGo test server, with one user per protocol, and an end-to-end upload check.',
+              text: 'Technical lead, directing the development team, including an external contractor, from requirements to release.',
             },
           ],
         },

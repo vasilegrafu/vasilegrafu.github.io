@@ -118,12 +118,6 @@ export default function ResumePrintPage() {
       {resume.summary().map((para) => (
         <p key={para.slice(0, 32)}>{withLinks(para)}</p>
       ))}
-      <p className="industry">
-        <b>Industry:</b> {resume.industry()}
-      </p>
-      <p className="industry-next">
-        <b>Languages:</b> {resume.languages}
-      </p>
 
       <h2>Skills</h2>
       <div className="skills">
@@ -214,6 +208,9 @@ export default function ResumePrintPage() {
           <b>{e.degree}</b>, {e.school} <span className="nowrap">({e.period})</span>
         </p>
       ))}
+
+      <h2>Languages</h2>
+      <p>{resume.languages}</p>
     </div>
   );
 }

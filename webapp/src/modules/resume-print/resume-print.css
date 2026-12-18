@@ -97,12 +97,6 @@
   page-break-after: avoid;
 }
 
-.resume-print .industry {
-  margin-top: 6px;
-}
-.resume-print .industry-next {
-  margin-top: 1px;
-}
 .resume-print .skills p {
   margin-top: 3px;
   padding-left: 12px;
