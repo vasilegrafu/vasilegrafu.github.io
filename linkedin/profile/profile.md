@@ -31,7 +31,7 @@ _787 characters._
 `January 2022 – Present` · `Bucharest, Romania`
 
 ```
-I lead the Webservices Team — one of the company’s core teams — building applications that handle millions of requests per day and support multiple business-critical systems. Most weeks I wear several hats at once: software architect, software engineer, AI engineer and engineering manager. In practice that means owning the architecture, writing a large share of the code, building the AI systems on top of it, and still setting direction for the team.
+I lead the Webservices Team, one of nShift’s core teams, whose services support several business-critical systems. I combine the roles of engineering manager, software architect, AI engineer and developer: I own the architecture, write a large part of the code, build the AI systems on top of it, and set the direction for the team.
 
 • Software architecture: design and implementation of scalable, secure, and maintainable systems.
 • Software engineering: shared components, application structure, data flow, database design, security, and infrastructure.
@@ -71,7 +71,7 @@ _1626 characters (limit 2,000)._
 `2010 – 2017` · `Bucharest, Romania`
 
 ```
-I led the Webservices Team, behind the 50 web services that served over 10,000 business clients in the Consignor application suite.
+I led the Webservices Team, responsible for the web services of the Consignor application suite, which served more than 10,000 business clients.
 
 • Applications at the core of the platform: built Routing Codes, Address Lookup and Sending Edifacts — all still part of the nShift ecosystem today.
 • Custom Price Calculation Engine: kept developing the engine I had built the year before, as its use spread across the platform.
@@ -90,7 +90,7 @@ _867 characters (limit 2,000)._
 I designed and built the Custom Price Calculation Engine, and when the manager left the following year I took over the Webservices Team as Technical Lead.
 
 • Custom Price Calculation Engine: designed and built it — customers upload the rates they have agreed with their carriers, the engine parses that price sheet, and it calculates the price of each shipment from it.
-• Still in production: written in 2009 and running today across nShift, where thousands of customers depend on it.
+• Still in production: in use across nShift since 2009.
 • Outgrew one developer: the application became large enough to need its own team, first at Edisoft and later Consignor, building price sheets with customers and training them on it.
 
 Tech: C# / .NET, ASP.NET Web Forms, WCF · SQL Server · SVN

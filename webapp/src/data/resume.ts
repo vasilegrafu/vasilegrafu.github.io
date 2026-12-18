@@ -141,8 +141,10 @@ export const resume = {
   },
 
   // Each role carries the full list of what I did there, the same points as
-  // the Career page, in plain English. Key projects follow as one sentence
-  // each: a reader who wants the detail finds it on the Projects page.
+  // the Career page. Key projects follow, each with a description line and a
+  // few bullets. Every bullet's text starts with a capital letter after its
+  // bold lead. No figure that is not public: no team sizes, no counts of
+  // services, agents, products, environments or requests.
   roles: [
     {
       period: '2022 - Present',
@@ -153,43 +155,43 @@ export const resume = {
       bullets: [
         {
           lead: 'Team leadership:',
-          text: "lead the Webservices Team, one of nShift's core teams. I set clear goals and direction, and keep every team member motivated and effective.",
+          text: "Lead the Webservices Team, one of nShift's core teams. Set goals and direction, and keep the team motivated and effective.",
         },
         {
           lead: 'Engineering standards:',
-          text: 'set the development practices and quality standards the team works by, so that it works well together and delivers faster.',
+          text: "Defined the team's development practices and quality standards, improving collaboration and delivery speed.",
         },
         {
           lead: 'Technical guidance:',
-          text: 'solve difficult problems together with the developers, review designs, and make the important technical decisions.',
+          text: 'Review designs, resolve complex technical issues together with the developers, and make the key technical decisions.',
         },
         {
           lead: 'Hiring and mentoring:',
-          text: 'hire, onboard and mentor engineers, to build a skilled team that works well together.',
+          text: 'Hire, onboard and mentor engineers to build a skilled and cohesive team.',
         },
         {
-          lead: 'Scrum Master:',
-          text: 'run the stand-ups, planning and retrospectives, and keep communication clear between product owners and developers.',
+          lead: 'Agile delivery:',
+          text: 'Act as Scrum Master: stand-ups, planning and retrospectives, and clear communication between product owners and developers.',
         },
         {
           lead: 'Software architecture:',
-          text: 'design and build systems that scale, stay secure and are easy to maintain.',
+          text: 'Design scalable, secure and maintainable systems.',
         },
         {
           lead: 'Software engineering:',
-          text: 'shared components, application structure, data flow, database design, security and infrastructure.',
+          text: "Build the shared components, application structure, data flow and database design of the team's services.",
         },
         {
           lead: 'AI engineering:',
-          text: 'the agentic AI systems built on top: LLMs, agent orchestration, RAG, and MCP servers and tool integrations.',
+          text: 'Build agentic AI systems: LLMs, agent orchestration, RAG, MCP servers and tool integrations.',
         },
         {
           lead: 'Cloud:',
-          text: 'the AWS environments the services run on, and the CI/CD pipelines that deploy to them.',
+          text: 'Own the AWS environments the services run on, and the CI/CD pipelines that deploy to them.',
         },
         {
           lead: 'Test automation:',
-          text: 'helped build the end-to-end test framework for the APIs and the UI, and the tests that run on it.',
+          text: 'Helped build the end-to-end test framework for the APIs and the UI, and its test suites.',
         },
       ],
       projects: [
@@ -200,7 +202,7 @@ export const resume = {
           bullets: [
             {
               lead: 'Architecture:',
-              text: "Designed the multi-agent routing model. Requests go directly to the product's agent with the full conversation context, replacing an orchestrator-first design that lost context on follow-up questions. Agents delegate cross-product questions to each other.",
+              text: "Designed the multi-agent routing model. Requests go directly to the product's agent with the full conversation context, and agents delegate cross-product questions to each other.",
             },
             {
               lead: 'Delivery:',
@@ -227,7 +229,7 @@ export const resume = {
             },
             {
               lead: 'Security:',
-              text: 'Designed the access model: OAuth 2.0 and JWT authentication, authorisation per service, and exposure of only the tools each audience may use.',
+              text: 'Designed the access model: token-based authentication, authorisation per service, and exposure of only the tools each audience may use.',
             },
             {
               lead: 'Integration:',
@@ -258,7 +260,7 @@ export const resume = {
             },
             {
               lead: 'AI:',
-              text: 'Built a proof of concept in which an AI agent edits rate cards from natural-language instructions. Integration with nShift Companion is in progress.',
+              text: 'Built a proof of concept in which an AI agent edits rate cards from natural-language instructions.',
             },
           ],
         },
@@ -308,31 +310,31 @@ export const resume = {
       bullets: [
         {
           lead: 'Two teams at once:',
-          text: 'led the Webservices Team, which ran the web services behind the Consignor client applications, and the Integration Team, which connected Consignor to WooCommerce, Magento and Klarna.',
+          text: 'Led the Webservices Team, responsible for the web services behind the Consignor client applications, and the Integration Team, which connected Consignor to WooCommerce, Magento and Klarna.',
         },
         {
           lead: 'Team leadership:',
-          text: 'set goals and direction for both teams, and made sure both teams worked toward the same platform.',
+          text: 'Set goals and direction for both teams, and aligned them on one platform.',
         },
         {
           lead: 'Hiring and mentoring:',
-          text: 'hired, onboarded and trained the people who joined either team.',
+          text: 'Hired, onboarded and trained the engineers who joined both teams.',
         },
         {
           lead: 'Technical guidance:',
-          text: 'solved difficult problems together with the developers.',
+          text: 'Resolved complex technical issues together with the developers.',
         },
         {
           lead: 'Software architecture:',
-          text: 'owned the design decisions for the whole Consignor product suite: service boundaries, shared components and the data model.',
+          text: 'Owned the design decisions for the Consignor product suite: service boundaries, shared components and the data model.',
         },
         {
           lead: 'Software engineering:',
-          text: 'shared components, application structure and database design across the suite, and the PHP integrations with the e-commerce platforms.',
+          text: 'Built shared components, application structure and database design across the suite, and the PHP integrations with the e-commerce platforms.',
         },
         {
           lead: 'Cloud:',
-          text: 'moved the platform on AWS from EC2 to Docker containers on ECS and Fargate, with CI/CD pipelines that deploy to them.',
+          text: 'Moved the platform on AWS from EC2 to Docker containers on ECS and Fargate, with CI/CD pipelines that deploy to them.',
         },
       ],
       tech: 'C#, .NET, ASP.NET Core, PHP, AWS (EC2, ECS, Fargate, S3, CloudFormation), Docker, Git, Prince2',
@@ -345,27 +347,27 @@ export const resume = {
       bullets: [
         {
           lead: 'Webservices Team:',
-          text: 'led the team behind the web services of the Consignor product suite, which served more than 10,000 business clients.',
+          text: 'Led the team responsible for the web services of the Consignor product suite, which served more than 10,000 business clients.',
         },
         {
           lead: 'Core applications:',
-          text: 'built Routing Codes and Sending Edifacts. Both are still part of the nShift platform today.',
+          text: 'Built Routing Codes and Sending Edifacts, both still part of the nShift platform.',
         },
         {
           lead: 'Custom Price Calculation Engine:',
-          text: 'continued to develop the engine I built in 2009, as more of the platform started to use it.',
+          text: 'Continued to develop the engine as its use grew across the platform.',
         },
         {
           lead: 'Software architecture:',
-          text: 'owned the design decisions for the Consignor suite, from service boundaries to the data model.',
+          text: 'Owned the design decisions for the Consignor suite, from service boundaries to the data model.',
         },
         {
           lead: 'Software engineering:',
-          text: 'wrote a large part of the code myself, as part of the team, not only as its lead.',
+          text: 'Wrote a large part of the code, working within the team as well as leading it.',
         },
         {
           lead: 'Mentoring:',
-          text: 'onboarded junior and senior developers, and helped hire the people who joined.',
+          text: 'Onboarded junior and senior developers, and contributed to hiring.',
         },
       ],
       tech: 'C#, .NET, ASP.NET MVC, WCF, SQL Server, JavaScript, AWS (EC2, S3)',
@@ -378,19 +380,19 @@ export const resume = {
       bullets: [
         {
           lead: 'Custom Price Calculation Engine:',
-          text: 'designed and built it. Customers upload the prices they agreed with their carriers, and the engine calculates the price of every shipment from them.',
+          text: 'Designed and built the engine that calculates the price of every shipment from the rates customers agree with their carriers.',
         },
         {
           lead: 'Still in production:',
-          text: 'written in 2009 and still in use across nShift. I am now the main developer of its replacement (Custom Price Calculation, above).',
+          text: 'In use across nShift since 2009. Now the main developer of its replacement (Custom Price Calculation, above).',
         },
         {
           lead: 'Grew into a team:',
-          text: 'the application became large enough to need its own team, first at Edisoft and later at Consignor. The team builds price sheets with customers and trains them to use it.',
+          text: 'The application grew large enough to need its own team, which builds price sheets with customers and trains them to use it.',
         },
         {
           lead: 'Promotion:',
-          text: 'when the team manager left in 2010, I took over the Webservices Team as Technical Lead.',
+          text: 'In 2010, took over the Webservices Team as Technical Lead.',
         },
       ],
       tech: 'C#, .NET, ASP.NET Web Forms, WCF, SQL Server',
@@ -404,15 +406,15 @@ export const resume = {
       bullets: [
         {
           lead: 'Optimus ERP modules:',
-          text: 'owned modules of the Optimus ERP system from start to finish: specification, development, testing and deployment.',
+          text: 'Owned modules of the Optimus ERP system end to end: specification, development, testing and deployment.',
         },
         {
           lead: 'Feature planning:',
-          text: 'planned the development of new features together with the design department.',
+          text: 'Planned new features together with the design department.',
         },
         {
           lead: 'Quality:',
-          text: 'improved existing features, and analysed and fixed every defect reported by the quality department.',
+          text: 'Improved existing features, and analysed and resolved the defects reported by the quality department.',
         },
       ],
       tech: 'C#, .NET, WinForms, SQL Server',
@@ -426,7 +428,7 @@ export const resume = {
       bullets: [
         {
           lead: 'Silent Hunter 4:',
-          text: 'designed and built the framework that manages how the crew, weapons and equipment of the submarine develop during the game.',
+          text: "Designed and built the framework that manages how the submarine's crew, weapons and equipment develop during the game.",
         },
         {
           lead: 'King Kong (PC):',
@@ -434,11 +436,11 @@ export const resume = {
         },
         {
           lead: 'Blazing Angels (PC):',
-          text: 'the save and load system, and the Windows Media Center integration.',
+          text: 'Save and load system, and Windows Media Center integration.',
         },
         {
           lead: "Tom Clancy's H.A.W.X:",
-          text: 'the ERS (Enhanced Reality System) module.',
+          text: 'ERS (Enhanced Reality System) module.',
         },
       ],
       tech: 'C++, STL',

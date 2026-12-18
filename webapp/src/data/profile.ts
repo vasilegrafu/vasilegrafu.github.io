@@ -14,7 +14,7 @@ export const site = {
   // imports this module before Vite has substituted `__BUILD_YEAR__`. Nothing
   // there reads either of these, so they are only evaluated inside the app.
   get tagline() {
-    return `Engineer and architect with ${yearsSince(careerStart)}+ years in software — from game programming to cloud platforms handling millions of requests a day, now building agentic AI systems.`;
+    return `Engineering manager and architect with ${yearsSince(careerStart)}+ years in software, from game programming to cloud platforms, now building agentic AI systems.`;
   },
   // Long form, the summary at the top of the resume PDF — free to say more
   // than the meta description can.
@@ -98,31 +98,36 @@ export interface Role {
   tech?: string[];
 }
 
+// The Career page. Same points and wording as the resume's roles
+// (src/data/resume.ts), in plain, senior English: many readers are not native
+// speakers. No figure that is not public: no team sizes, no counts of
+// services, agents, products, environments or requests.
 export const experience: Role[] = [
   {
     company: 'nShift (formerly Consignor)',
     position: 'Engineering Manager',
-    icon: 'lucide:sparkles', // nShift — AI era
+    icon: 'lucide:sparkles', // nShift, AI era
     period: 'January 2022 – Present',
     location: 'Bucharest, Romania',
     aboutShort:
-      'Global delivery-management platform — over 1,000 carriers across some 190 countries.',
+      'Global delivery management platform: more than 1,000 carriers in about 190 countries.',
     about:
-      'nShift is a global leader in delivery and experience management software, formed in 2021 from the merger of Consignor, Unifaun and Transsmart. Its cloud platform covers the whole parcel journey — checkout delivery options, rule-based carrier selection, label and document generation, tracking, and returns — connecting retailers, 3PLs and manufacturers to a network of over 1,000 carriers across some 190 countries, with integrations into 450+ OMS, ERP and WMS systems.',
+      'nShift is a global leader in delivery and experience management software, formed in 2021 by the merger of Consignor, Unifaun and Transsmart. Its cloud platform covers the whole parcel journey: delivery options at checkout, rule-based carrier selection, labels and documents, tracking and returns. It connects retailers, logistics providers (3PLs) and manufacturers to more than 1,000 carriers in about 190 countries, with integrations into more than 450 OMS, ERP and WMS systems.',
     summary:
-      'I lead the Webservices Team — one of the company’s core teams — building applications that handle millions of requests per day and support multiple business-critical systems. Most weeks I wear several hats at once: software architect, software engineer, AI engineer and engineering manager. In practice that means owning the architecture, writing a large share of the code, building the AI systems on top of it, and still setting direction for the team.',
+      'I lead the Webservices Team, one of nShift’s core teams, whose services support several business-critical systems. I combine the roles of engineering manager, software architect, AI engineer and developer: I own the architecture, write a large part of the code, build the AI systems on top of it, and set the direction for the team.',
     bullets: [
-      'Software architecture: design and implementation of scalable, secure, and maintainable systems.',
-      'Software engineering: shared components, application structure, data flow, database design, security, and infrastructure.',
-      'AI engineering: the agentic systems built on top — LLMs, agent orchestration, RAG, and MCP servers and tool integrations.',
-      'Solution Architect: cloud environments on AWS, and the CI/CD pipelines that deliver to them.',
-      'Test automation: helped build the end-to-end test framework covering the APIs and the UI, and the tests that run on it.',
-      'Lead and manage the Webservices Team: setting clear goals, providing direction, and keeping every member motivated and effective.',
-      'Establish engineering processes and standards: consistent development practices that improve collaboration, maintain quality, and accelerate delivery.',
-      'Provide technical guidance: solving complex issues alongside developers, reviewing designs, and making critical decisions on challenging topics.',
-      'Recruit and develop engineers: active role in hiring, onboarding, and mentoring to build a skilled, cohesive team.',
-      'Act as Scrum Master: stand-ups, planning, retrospectives, and effective communication between Product Owners and developers.',
+      'Team leadership: Lead the Webservices Team, one of nShift’s core teams. Set goals and direction, and keep the team motivated and effective.',
+      'Engineering standards: Defined the team’s development practices and quality standards, improving collaboration and delivery speed.',
+      'Technical guidance: Review designs, resolve complex technical issues together with the developers, and make the key technical decisions.',
+      'Hiring and mentoring: Hire, onboard and mentor engineers to build a skilled and cohesive team.',
+      'Agile delivery: Act as Scrum Master: stand-ups, planning and retrospectives, and clear communication between product owners and developers.',
+      'Software architecture: Design scalable, secure and maintainable systems.',
+      'Software engineering: Build the shared components, application structure, data flow and database design of the team’s services.',
+      'AI engineering: Build agentic AI systems: LLMs, agent orchestration, RAG, MCP servers and tool integrations.',
+      'Cloud: Own the AWS environments the services run on, and the CI/CD pipelines that deploy to them.',
+      'Test automation: Helped build the end-to-end test framework for the APIs and the UI, and its test suites.',
     ],
+    leadBullets: 1,
     tech: [
       'C# / .NET, ASP.NET Core',
       'Python, FastAPI, SQLAlchemy',
@@ -143,22 +148,21 @@ export const experience: Role[] = [
     period: 'January 2017 – January 2022',
     location: 'Bucharest, Romania',
     aboutShort:
-      'Scandinavia’s leading multi-carrier shipping software; 10,000+ business customers.',
+      'Scandinavia’s leading multi-carrier shipping software; more than 10,000 business customers.',
     about:
-      'Founded in Oslo in 1997, Consignor grew into one of the largest suppliers of transport administration and multi-carrier shipping software in Scandinavia, serving more than 10,000 business customers from offices in Norway, Sweden, Denmark, Finland, Romania and the UK. In 2021 it merged with Unifaun and Transsmart to become nShift.',
+      'Founded in Oslo in 1997, Consignor became one of the largest suppliers of transport administration and multi-carrier shipping software in Scandinavia. It served more than 10,000 business customers from offices in Norway, Sweden, Denmark, Finland, Romania and the UK. In 2021 it merged with Unifaun and Transsmart to form nShift.',
     summary:
-      'I led two teams — the Webservices Team and the Integration Team — and wore the hat each situation demanded: Team Manager, Technical Lead, Project Manager (Prince2), or Software Developer. In practice that meant hiring and training the people who joined, owning the critical architecture decisions, running projects across team boundaries — and still writing code myself. These years also spanned the 2021 merger with Unifaun and Transsmart that turned Consignor into nShift.',
+      'I led two teams at the same time, the Webservices Team and the Integration Team, and took the role each situation required: team manager, technical lead, project manager (Prince2) or developer. This meant hiring and training new team members, owning the key architecture decisions, running projects across teams, and continuing to write code. These years also included the 2021 merger with Unifaun and Transsmart that formed nShift.',
     bullets: [
-      'Webservices Team: ran the web services serving the client components of the Consignor business.',
-      'Integration Team: brought Consignor functionality to the major e-commerce and checkout platforms — WooCommerce, Magento and Klarna.',
-      'Software architecture: the design decisions across the Consignor suite — service boundaries, shared components and the data model.',
-      'Software engineering: shared components, application structure and database design across the suite, and the PHP integrations into the e-commerce platforms.',
-      'Solution Architect: the AWS environments the platform ran on, from EC2 to Docker containers on ECS and Fargate, and the CI/CD pipelines that deployed to them.',
-      'Team leadership: set goals and direction for both teams, keeping two groups with very different missions pulling toward one platform.',
-      'Technical guidance: worked through the hard problems alongside the developers.',
-      'Recruit and develop engineers: hiring, onboarding, and training the people who joined either team.',
+      'Two teams at once: Led the Webservices Team, responsible for the web services behind the Consignor client applications, and the Integration Team, which connected Consignor to WooCommerce, Magento and Klarna.',
+      'Team leadership: Set goals and direction for both teams, and aligned them on one platform.',
+      'Hiring and mentoring: Hired, onboarded and trained the engineers who joined both teams.',
+      'Technical guidance: Resolved complex technical issues together with the developers.',
+      'Software architecture: Owned the design decisions for the Consignor product suite: service boundaries, shared components and the data model.',
+      'Software engineering: Built shared components, application structure and database design across the suite, and the PHP integrations with the e-commerce platforms.',
+      'Cloud: Moved the platform on AWS from EC2 to Docker containers on ECS and Fargate, with CI/CD pipelines that deploy to them.',
     ],
-    leadBullets: 2,
+    leadBullets: 1,
     tech: [
       'C# / .NET, ASP.NET Core',
       'PHP',
@@ -175,15 +179,16 @@ export const experience: Role[] = [
     period: '2010 – 2017',
     location: 'Bucharest, Romania',
     summary:
-      'I led the Webservices Team, behind the 50 web services that served over 10,000 business clients in the Consignor application suite.',
+      'I led the Webservices Team, responsible for the web services of the Consignor application suite, which served more than 10,000 business clients.',
     bullets: [
-      'Applications at the core of the platform: built Routing Codes and Sending Edifacts — both still part of the nShift ecosystem today.',
-      'Custom Price Calculation Engine: kept developing the engine I had built the year before, as its use spread across the platform.',
-      'Software architecture and solution design: owned the design decisions across the Consignor suite, from service boundaries to data model.',
-      'Software engineering: wrote a large share of the code myself, alongside the team rather than above it.',
-      'Mentoring: brought on junior and senior developers, and helped hire the people who joined.',
+      'Webservices Team: Led the team responsible for the web services of the Consignor product suite.',
+      'Core applications: Built Routing Codes and Sending Edifacts, both still part of the nShift platform.',
+      'Custom Price Calculation Engine: Continued to develop the engine as its use grew across the platform.',
+      'Software architecture: Owned the design decisions for the Consignor suite, from service boundaries to the data model.',
+      'Software engineering: Wrote a large part of the code, working within the team as well as leading it.',
+      'Mentoring: Onboarded junior and senior developers, and contributed to hiring.',
     ],
-    leadBullets: 2,
+    leadBullets: 1,
     tech: [
       'C# / .NET, ASP.NET MVC, WCF',
       'SQL Server',
@@ -198,15 +203,16 @@ export const experience: Role[] = [
     icon: 'lucide:code-xml', // hands-on developer
     period: '2009 – 2010',
     location: 'Bucharest, Romania',
-    aboutShort: 'Later rebranded as Consignor; today part of nShift.',
+    aboutShort: 'Later renamed Consignor; today part of nShift.',
     about:
-      'Edisoft was later rebranded as Consignor — the Scandinavian multi-carrier shipping software business that merged with Unifaun and Transsmart in 2021 to become nShift. The name changed; the platform and the team did not.',
+      'Edisoft was later renamed Consignor, the Scandinavian multi-carrier shipping software company that merged with Unifaun and Transsmart in 2021 to form nShift. The name changed, but the platform and the team remained the same.',
     summary:
-      'I designed and built the Custom Price Calculation Engine, and when the manager left the following year I took over the Webservices Team as Technical Lead.',
+      'I designed and built the Custom Price Calculation Engine, and in 2010 took over the Webservices Team as Technical Lead.',
     bullets: [
-      'Custom Price Calculation Engine: designed and built it — customers upload the rates they have agreed with their carriers, the engine parses that price sheet, and it calculates the price of each shipment from it.',
-      'Still in production: written in 2009 and running today across nShift, where thousands of customers depend on it.',
-      'Outgrew one developer: the application became large enough to need its own team, first at Edisoft and later Consignor, building price sheets with customers and training them on it.',
+      'Custom Price Calculation Engine: Designed and built the engine that calculates the price of every shipment from the rates customers agree with their carriers.',
+      'Still in production: In use across nShift since 2009. Now the main developer of its replacement, Custom Price Calculation.',
+      'Grew into a team: The application grew large enough to need its own team, which builds price sheets with customers and trains them to use it.',
+      'Promotion: In 2010, took over the Webservices Team as Technical Lead.',
     ],
     tech: [
       'C# / .NET, ASP.NET Web Forms, WCF',
@@ -217,18 +223,18 @@ export const experience: Role[] = [
   {
     company: 'TeamNet',
     position: 'Senior Software Engineer',
-    icon: 'lucide:package', // TeamNet — ERP
+    icon: 'lucide:package', // TeamNet, ERP
     period: '2008 – 2009',
     location: 'Bucharest, Romania',
-    aboutShort: 'Romanian technology and systems-integration company.',
+    aboutShort: 'Romanian technology and systems integration company.',
     about:
-      'TeamNet International, a Romanian technology and systems-integration company delivering software, IT infrastructure, and technology solutions for major public- and private-sector organizations.',
+      'TeamNet International is a Romanian technology and systems integration company that delivers software, IT infrastructure and technology solutions for large public and private organisations.',
     summary:
-      'I was responsible for Optimus ERP modules end to end, from specification through testing and deployment.',
+      'I owned Optimus ERP modules end to end, from specification through testing and deployment.',
     bullets: [
-      'Optimus ERP modules: managed them through every development step, from specification to testing and deployment.',
-      'Feature planning: built development plans for new features with the design department.',
-      'Quality and maintenance: enhanced existing features, and triaged and resolved every defect raised by the Quality Department.',
+      'Optimus ERP modules: Owned modules of the Optimus ERP system end to end: specification, development, testing and deployment.',
+      'Feature planning: Planned new features together with the design department.',
+      'Quality: Improved existing features, and analysed and resolved the defects reported by the quality department.',
     ],
     tech: ['C# / .NET, WinForms', 'SQL Server'],
   },
@@ -240,13 +246,13 @@ export const experience: Role[] = [
     location: 'Bucharest, Romania',
     aboutShort: 'One of the world’s largest video game publishers.',
     about:
-      'Ubisoft is a French video game publisher founded in 1986 by the Guillemot brothers and now one of the largest in the world, with studios across more than 45 locations behind franchises such as Assassin’s Creed, Far Cry, Rainbow Six and Prince of Persia. Ubisoft Bucharest, opened in 1992, was the company’s first production studio outside France and grew into one of its largest.',
+      'Ubisoft is a French video game publisher and one of the largest in the world, with studios in more than 45 locations and franchises such as Assassin’s Creed, Far Cry, Rainbow Six and Prince of Persia. Ubisoft Bucharest, opened in 1992, was the company’s first production studio outside France and became one of its largest.',
     summary:
-      'I designed, developed, and optimized gameplay and platform modules on four shipped and in-development titles.',
+      'I designed, developed and optimised gameplay and platform modules for released and in-development games.',
     bullets: [
-      'Silent Hunter 4: designed and built the framework managing the evolution of the Crew, Weapons, and Equipment of the U-Boat simulator.',
-      'King Kong (PC): Windows Media Center integration, multithreaded rendering, and the security module.',
-      'Blazing Angels (PC): Save/Load system and Media Center shell implementation.',
+      'Silent Hunter 4: Designed and built the framework that manages how the submarine’s crew, weapons and equipment develop during the game.',
+      'King Kong (PC): Windows Media Center integration, multithreaded rendering and the security module.',
+      'Blazing Angels (PC): Save and load system, and Windows Media Center integration.',
       'Tom Clancy’s H.A.W.X: ERS (Enhanced Reality System) module.',
     ],
     tech: [
@@ -376,38 +382,43 @@ export interface Project {
 
 // The systems I built, for the Projects page only: written for recruiters and
 // employers, so what each one does and my part in it, not how. The order is
-// deliberate — my own open-source work first, then the AI work at nShift.
-// Neither the printable resume nor the Career page reads this list.
+// deliberate: my own open-source work first, then the AI work at nShift.
+// Neither the printable resume nor the Career page reads this list, but the
+// wording follows the resume's key projects.
 //
-// Public page: no internal names, hostnames, suppliers, customers, scopes or
-// costs. Backends are named by business function only.
+// Plain, senior English: many readers are not native speakers.
+//
+// Public page: no internal hostnames, suppliers, customers, scopes or costs,
+// and no figure that is not public: no team sizes, no counts of agents,
+// products, environments or tool servers. Backends are named by business
+// function only.
 export const projects: Project[] = [
   {
     title: 'Specifications as a graph',
     icon: 'lucide:network',
     role: 'Creator · Personal project, open source · 2026',
     description:
-      'specs-builder turns a conversation into a complete product specification. You describe the product in plain words to Claude Code; it writes the requirements, rules, screens and a clickable prototype with you, and asks about whatever you left open. Everything is kept as small, linked facts, so nothing is written twice — and before you change anything, it shows you everything that change will touch.',
+      'specs-builder turns a conversation into a complete product specification. You describe the product in plain language to Claude Code, and it writes the requirements, rules, screens and a clickable prototype with you, asking about anything left open. Everything is stored as small, linked facts, so nothing is written twice, and every change shows its impact before it is made.',
     did: [
       {
-        label: 'Designed and built it end to end',
-        text: 'the instructions Claude Code follows to write a specification with you, the structure every specification is stored in, and the small web application that opens it in your browser.',
+        label: 'End-to-end design',
+        text: 'Designed and built the instructions Claude Code follows, the structure each specification is stored in, and the web application that displays it in the browser.',
       },
       {
-        label: 'No more out-of-date copies',
-        text: 'each fact — a requirement, a rule, a screen — is written once and linked to everything that depends on it, so the specification, the prototype and the code cannot quietly drift apart.',
+        label: 'Single source of truth',
+        text: 'Each fact (a requirement, a rule, a screen) is written once and linked to everything that depends on it, so the specification, the prototype and the code stay consistent.',
       },
       {
-        label: 'Know the cost of a change before you make it',
-        text: 'ask for a change and it lists every requirement, screen and flow it affects, waits for your yes, then flags what needs a second look.',
+        label: 'Impact before change',
+        text: 'For each requested change, it lists every affected requirement, screen and flow, waits for approval, and then flags what needs review.',
       },
       {
-        label: 'Start from what you already have',
-        text: 'point it at an existing product — its code, database, APIs, website or documents — and its agents write the specification from it, showing where each requirement came from.',
+        label: 'Start from an existing product',
+        text: 'Its agents write the specification from an existing product (code, database, APIs, website or documents), and show where each requirement came from.',
       },
       {
-        label: 'One source for people and for AI',
-        text: 'product owners, designers and testers read it in a browser, with a map of how everything connects and a clickable prototype, and can share it as a single HTML file; coding agents read the same files and rebuild only what changed.',
+        label: 'For people and for AI',
+        text: 'Product owners, designers and testers read it in the browser, with a map of all connections and a clickable prototype, and can share it as a single HTML file. Coding agents read the same files and rebuild only what changed.',
       },
     ],
     tags: ['Claude Code', 'Agent Skills', 'Multi-agent', 'Python', 'SQLite', 'JavaScript'],
@@ -422,23 +433,23 @@ export const projects: Project[] = [
     icon: 'lucide:bot-message-square',
     role: 'Lead engineer · nShift · 2025 – present',
     description:
-      'A production AI assistant built into nShift’s checkout, tracking, returns and portal products. Each product has its own agent, with its own knowledge and tools, and the agents can consult one another.',
+      'Conversational AI assistant embedded in nShift’s products (checkout, tracking, returns, audit and customer portal), built on a multi-agent architecture with a dedicated agent for each product.',
     did: [
       {
-        label: 'Multi-agent design',
-        text: 'designed how a question reaches the right agent — straight to the product’s own agent when the product is known, so follow-up questions keep their context — and let agents consult one another, with a guard against delegating in circles.',
+        label: 'Architecture',
+        text: 'Designed the multi-agent routing model. Requests go directly to the product’s agent with the full conversation context, and agents delegate cross-product questions to each other.',
       },
       {
-        label: 'Five production agents',
-        text: 'built and shipped one agent per product area, each with its own prompts, tools and knowledge, and admin-managed starter questions.',
+        label: 'Production agents',
+        text: 'Built and released the production agents, each with its own prompts, tools and knowledge scope, and admin-managed starter questions.',
       },
       {
-        label: 'Knowledge pipeline (RAG)',
-        text: 'imports the help-centre articles, keeps them in sync on a schedule, limits each agent to its own product’s content, and cites the source articles in its answers.',
+        label: 'Knowledge (RAG)',
+        text: 'Built the retrieval pipeline that indexes help-centre content on a schedule, scoped per product, with cited sources.',
       },
       {
-        label: 'Actions, not just answers',
-        text: 'connected the agents to company systems through MCP, and built a support-ticket flow where the assistant drafts the ticket and the user confirms it before anything is created.',
+        label: 'Actions, not only answers',
+        text: 'Connected the agents to core business systems through MCP, and built a support-ticket flow in which the assistant drafts the ticket and creates it only after the user confirms.',
       },
     ],
     tags: [
@@ -460,31 +471,31 @@ export const projects: Project[] = [
     icon: 'lucide:workflow',
     role: 'Creator and project owner · nShift · 2026 – present',
     description:
-      'One secure, governed entry point between AI agents and the company’s systems, built on the Model Context Protocol (MCP). AI clients — the company’s own assistant and third-party agent platforms — connect to the gateway, which checks who they are and what they may use, and routes each request to the right tool server: tracking, user management, invoicing and more.',
+      'Central, secured access layer between AI agents and nShift’s systems, based on the Model Context Protocol (MCP). AI clients, including nShift’s own assistant and third-party agent platforms, connect through the gateway, which verifies their identity and permissions and routes each request to the right tool server: tracking, user management, invoicing and more.',
     did: [
       {
-        label: 'From first commit to production',
-        text: 'led the technical design and the build on the open-source agentgateway, and took it from the first commit to production in four environments.',
+        label: 'Ownership',
+        text: 'Initiated and led the technical design and the build on the open-source agentgateway, and took it from first commit to production across all environments.',
       },
       {
-        label: 'Security model',
-        text: 'every caller’s identity is checked, permissions are enforced per tool server, and private backends receive only the identity details they need.',
+        label: 'Security',
+        text: 'Designed the access model: every caller is authenticated, permissions are enforced per tool server, and private backends receive only the identity details they need.',
       },
       {
-        label: 'Two gateways, one catalogue each',
-        text: 'an internal and an external variant, each publishing only the tools its audience may use, with one endpoint per product that combines several tool servers and shows each caller only what they are allowed.',
+        label: 'Internal and external deployments',
+        text: 'Each deployment exposes only the tools its audience may use, with one endpoint per product that combines several tool servers.',
       },
       {
-        label: 'Existing APIs as AI tools',
-        text: 'published existing REST APIs as MCP tools without rewriting them, and built a sample tool server as a template for other teams.',
+        label: 'Integration',
+        text: 'Exposed existing REST APIs as MCP tools without changes to them, and built a reference tool server as a template for other teams.',
       },
       {
-        label: 'Shipped like a product',
-        text: 'versioned, immutable releases with rollback, health checks and security scanning, and integration tests that check every deployed environment in one run.',
+        label: 'Release process',
+        text: 'Versioned, immutable releases with rollback, health checks and security scanning, and integration tests that verify every deployed environment in one run.',
       },
       {
         label: 'Adoption',
-        text: 'wrote the architecture docs and the onboarding guide teams use to add their own tool servers, and connected the company’s AI assistant to the first tools.',
+        text: 'Wrote the architecture documentation and the onboarding guide that teams use to add their own tool servers, and connected nShift’s AI assistant to the first tools.',
       },
     ],
     tags: ['MCP', 'Python', 'AWS ECS Fargate', 'Docker', 'GitHub Actions'],
@@ -494,31 +505,31 @@ export const projects: Project[] = [
     icon: 'lucide:calculator',
     role: 'Lead developer · nShift · 2026 – present',
     description:
-      'Where nShift’s customers keep the prices they have negotiated with carriers — zones, weight bands, surcharges, discounts — as digital rate cards they edit themselves. The engine then answers one question exactly: what does this shipment cost under this customer’s agreement? It replaces the custom-price part of an older pricing service.',
+      'Self-service pricing engine for carrier rates negotiated by customers (zones, weight bands, surcharges, discounts), maintained as digital rate cards. The engine calculates the exact cost of each shipment under the customer’s agreement. It replaces the custom-price part of an older pricing service.',
     did: [
       {
         label: 'Engine and API',
-        text: 'designed the new pricing API as its own web service and built most of its endpoints and the logic behind the rate-card editor, as main developer on a three-person team.',
+        text: 'Lead developer. Designed the pricing API as a standalone service and delivered most of its endpoints and the logic behind the rate-card editor.',
       },
       {
-        label: 'Engine roadmap',
-        text: 'own the new engine features rate managers need to model real carrier agreements: several price sheets per service, a richer pricing model, ready-made templates, and drafts, versions and publishing.',
+        label: 'Roadmap',
+        text: 'Own the engine roadmap: multiple price sheets per service, a richer pricing model, ready-made templates, and drafts, versioning and publishing.',
       },
       {
-        label: 'Mistakes caught before they cost money',
-        text: 'every change goes through one checked intake, so a rate card cannot go live half-valid, and every error points to the exact line so rate managers can fix it themselves.',
+        label: 'Validation',
+        text: 'Every change passes one validation step, so an invalid rate card cannot go live, and each error points to the exact line so rate managers can fix it themselves.',
       },
       {
-        label: 'Customer migration',
-        text: 'own the move of existing customers’ rate cards from the legacy service, kept backwards compatible and locked in by regression tests, so migrated customers see exactly the same prices.',
+        label: 'Migration',
+        text: 'Own the migration of existing customers from the legacy service, with backwards compatibility and regression testing that guarantees identical prices.',
       },
       {
-        label: 'AI in rate management',
-        text: 'built a proof of concept where an AI agent edits a rate card from a plain-language instruction — “raise the fuel surcharge to 15%” — and returns a validated sheet with a summary of the changes.',
+        label: 'AI',
+        text: 'Built a proof of concept in which an AI agent edits a rate card from a natural-language instruction and returns a validated sheet with a summary of the changes.',
       },
       {
-        label: 'Quality built in',
-        text: 'automated API tests on every environment, browser tests for the editor, and the user manual and design documentation.',
+        label: 'Quality',
+        text: 'Automated API tests on every environment, browser tests for the editor, and the user manual and design documentation.',
       },
     ],
     tags: [
@@ -538,23 +549,27 @@ export const projects: Project[] = [
     icon: 'lucide:map-pin',
     role: 'Creator and technical lead · nShift · 2023 – present',
     description:
-      'nShift’s shared service for understanding addresses across many countries: autocomplete as you type, address and postcode validation, geocoding and distance. It powers the pickup-point search shoppers see at checkout, where an exact location decides which parcel lockers and service points they are offered.',
+      'nShift’s central address service for multiple countries: autocomplete, address and postcode validation, geocoding and distance. It powers pickup-point search at checkout, where an exact location decides which parcel lockers and service points shoppers are offered.',
     did: [
       {
-        label: 'From proof of concept to platform',
-        text: 'designed and built the service from the first commit and grew it into a production platform other teams rely on; technical owner for three years, writing most of the code and guiding the developers and QA engineers who joined.',
+        label: 'Ownership',
+        text: 'Took it from proof of concept to a production platform other teams depend on, as technical owner and main developer, guiding the developers and QA engineers who joined.',
       },
       {
-        label: 'Seven address features in one API',
-        text: 'autocomplete, geocoding, reverse geocoding, postcode validation, postcode details, address splitting and distance.',
+        label: 'Address features',
+        text: 'Autocomplete, geocoding, reverse geocoding, postcode validation, postcode details, address splitting and distance, in one API.',
       },
       {
-        label: 'Fast as you type',
-        text: 'in-memory search indexes so suggestions come back without a database round-trip, plus work on startup time, memory and behaviour under traffic spikes, proven with stress tests before rollout.',
+        label: 'Performance',
+        text: 'Delivered fast autocomplete with in-memory search indexes, and improved startup time, memory use and behaviour under traffic spikes, confirmed by stress testing before rollout.',
       },
       {
-        label: 'Quality without the cost',
-        text: 'answers come from a licensed address dataset first, with a paid map service only as a fallback, and the data refreshes itself on a schedule.',
+        label: 'Cost',
+        text: 'Designed the data strategy: licensed address data first, a paid map API only as a fallback, and scheduled data updates.',
+      },
+      {
+        label: 'Adoption',
+        text: 'Led the adoption across products, including a step-by-step migration of pickup-point search.',
       },
     ],
     tags: ['C#', '.NET', 'ASP.NET Core', 'SQL Server', 'AWS ECS Fargate', 'Docker', 'GitHub Actions'],
@@ -564,19 +579,19 @@ export const projects: Project[] = [
     icon: 'lucide:cloud',
     role: 'Technical lead · nShift · 2026 – present',
     description:
-      'Many shipping customers still run warehouse, ERP and label systems that exchange files through folders. FileWatcher is a small background service installed on the customer’s own machine — Windows, Linux or macOS — that watches local folders and remote FTP, FTPS and SFTP servers and delivers every finished file to nShift reliably, even through network drops, restarts and updates.',
+      'Cross-platform agent (Windows, Linux, macOS) installed on customer machines. It monitors local folders and FTP, FTPS and SFTP servers, and transfers every completed file reliably to nShift, including through network interruptions, restarts and updates.',
     did: [
       {
-        label: 'Technical lead',
-        text: 'own the project and steer the developers on it, including an external contractor, from requirements to release.',
+        label: 'Leadership',
+        text: 'Technical lead and project owner. Direct the development team, including an external contractor, from requirements to release.',
       },
       {
-        label: 'Management web app',
-        text: 'the web app support uses every day: accounts, profiles, delivery endpoints, watch targets, settings, audit events and the status of every file.',
+        label: 'Management application',
+        text: 'Built most of the management web application used daily by support: accounts, profiles, delivery endpoints, watch targets, settings, audit events and per-file status.',
       },
       {
         label: 'Reliable delivery',
-        text: 'worked on the core pipeline — spotting new files, waiting until a file is completely written, uploading and archiving — and added a deduplication key so a repeated delivery is safely ignored.',
+        text: 'Contributed to the core pipeline: detecting new files, waiting until a file is complete, uploading and archiving. Added a deduplication key so that repeated deliveries are safely ignored.',
       },
     ],
     tags: ['C#', '.NET 10', 'ASP.NET Core', 'SFTP', 'GitHub Actions'],
