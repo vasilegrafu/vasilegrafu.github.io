@@ -43,8 +43,8 @@ export const resume = {
   // A function rather than a string: the year counts come from the build year,
   // which only exists once Vite has substituted it (see yearsSince).
   summary: () => [
-    'I have more than 20 years of experience in software development, covering enterprise software, cloud services and agentic AI platforms. I take systems from the first design to production: architecture, development, quality and operation. I combine hands-on engineering with technical leadership.',
-    `Today I lead nShift's Webservices Team, which works on the company's delivery platform. I am also responsible for the multi-agent AI assistant inside nShift's products, and for the gateway that connects AI agents to the company's systems. I have led teams for ${yearsSince(leadershipStart)} years, and I still write a large part of the code.`,
+    'I have more than 20 years of experience in software development, covering enterprise software, cloud services and agentic AI platforms. I take systems from the first design to production. I work closely with product managers, engineers and other teams, and I stay hands-on: designing systems, writing code and solving technical problems.',
+    `Today I lead nShift's Webservices Team, which works on the company's delivery platform, and I have led teams for ${yearsSince(leadershipStart)} years. I am also responsible for the multi-agent AI assistant inside nShift's products, and for the gateway that connects AI agents to internal systems.`,
   ],
   languages: 'Romanian (native), English (professional working proficiency)',
 
