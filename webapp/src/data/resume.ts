@@ -9,7 +9,7 @@
 // A bullet's `lead` is set in bold before its text, punctuation included, so
 // it can end in a colon, a comma or nothing. Links inside a text are written
 // as [label](url).
-import { careerStart, leadershipStart, site, yearsSince } from './profile';
+import { leadershipStart, site, yearsSince } from './profile';
 
 export interface ResumeBullet {
   lead?: string;
@@ -43,26 +43,27 @@ export const resume = {
   // A function rather than a string: the year counts come from the build year,
   // which only exists once Vite has substituted it (see yearsSince).
   summary: () => [
-    `Engineering manager and hands-on software architect with ${yearsSince(careerStart)}+ years in software. I started in game programming at Ubisoft, and today I build agentic AI platforms at nShift. I lead nShift's Webservices Team, one of the core teams behind nShift's delivery platform. I am also responsible for the multi-agent AI assistant inside nShift's products, and for the gateway that connects AI agents to the company's systems. I have led teams for ${yearsSince(leadershipStart)} years, for five of them two teams at the same time, and I still write a large part of the code.`,
+    'I have more than 20 years of experience in software development, covering enterprise software, cloud services and agentic AI platforms. I take systems from the first design to production: architecture, development, quality and operation. I combine hands-on engineering with technical leadership.',
+    `Today I lead nShift's Webservices Team, which works on the company's delivery platform. I am also responsible for the multi-agent AI assistant inside nShift's products, and for the gateway that connects AI agents to the company's systems. I have led teams for ${yearsSince(leadershipStart)} years, and I still write a large part of the code.`,
   ],
   languages: 'Romanian (native), English (professional working proficiency)',
 
   skills: [
     {
       label: 'Agentic AI',
-      text: 'multi-agent systems, RAG, MCP servers and gateways, LLMs (Claude, AWS Bedrock), AI-assisted engineering',
+      text: 'multi-agent systems, retrieval-augmented generation (RAG), Model Context Protocol (MCP) servers and gateways, large language models (LLMs), prompt engineering, testing and monitoring of AI agents, Claude, Claude Agent SDK, AWS Bedrock, AI-assisted engineering',
     },
     {
       label: 'Software and solution architecture',
-      text: 'distributed services and APIs at scale, Domain-Driven Design, System Design; C#, .NET, ASP.NET Core, Entity Framework, Python, FastAPI',
+      text: 'distributed services, REST APIs, Domain-Driven Design, System Design; C#, .NET, ASP.NET Core, Entity Framework, Python, FastAPI',
     },
     {
       label: 'Cloud and DevOps',
-      text: 'AWS (EC2, ECS, Fargate, RDS, S3, CloudFormation, CDK), Docker, GitHub Actions, CI/CD pipelines',
+      text: 'AWS (EC2, ECS, Fargate, RDS, S3, CloudFormation, CDK), infrastructure as code, Docker, GitHub Actions, CI/CD pipelines, monitoring',
     },
     {
       label: 'Delivery and quality',
-      text: 'from proof of concept to production, roadmaps, adoption across teams; end-to-end and regression test automation (pytest, Playwright)',
+      text: 'from proof of concept to production, adoption across teams; code reviews, end-to-end and regression test automation (pytest, Playwright), performance and stress testing',
     },
     {
       label: 'Data and frontend',
@@ -70,7 +71,7 @@ export const resume = {
     },
     {
       label: 'Engineering management',
-      text: 'leading teams, hiring and mentoring, engineering standards, Agile and Scrum',
+      text: 'leading teams, hiring and mentoring, engineering standards, technical roadmaps, stakeholder management (product managers, engineering managers and other teams), Agile and Scrum',
     },
   ],
 
